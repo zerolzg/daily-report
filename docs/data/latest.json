@@ -1,11 +1,11 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-28T08:05:18.588267",
+  "generated_at": "2026-11-29T08:05:17.552881",
   "assets": [
     {
       "type": "horizontal_bar",
       "title": "全球主要资产标的表现排名",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "data": [
         {
           "name": "布伦特原油",
