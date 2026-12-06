@@ -1,11 +1,11 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-05T08:05:18.067827",
+  "generated_at": "2026-12-06T08:05:17.963326",
   "assets": [
     {
       "type": "horizontal_bar",
       "title": "全球主要资产标的表现排名",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "data": [
         {
           "name": "沪铜主力",
@@ -79,9 +79,9 @@
         },
         {
           "name": "道琼斯工业指数",
-          "value": -0.78,
+          "value": -0.77,
           "direction": "down",
-          "close": 50759.66,
+          "close": 50760.79,
           "category": "股指"
         },
         {
