@@ -1,0 +1,933 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-08T08:05:18.538714",
+  "stocks": [
+    {
+      "name": "苹果",
+      "symbol": "AAPL",
+      "price": 349.46,
+      "change": 3.59,
+      "change_percent": 1.04,
+      "change_amount": 522.72,
+      "market_cap": 5078416321720
+    },
+    {
+      "name": "谷歌-A",
+      "symbol": "GOOGL",
+      "price": 287.77,
+      "change": 2.6,
+      "change_percent": 0.91,
+      "change_amount": 319.04,
+      "market_cap": 3537844380000
+    },
+    {
+      "name": "谷歌-C",
+      "symbol": "GOOG",
+      "price": 283.97,
+      "change": 2.44,
+      "change_percent": 0.87,
+      "change_amount": 301.11,
+      "market_cap": 3491127180000
+    },
+    {
+      "name": "微软",
+      "symbol": "MSFT",
+      "price": 458.71,
+      "change": 8.71,
+      "change_percent": 1.94,
+      "change_amount": 648.28,
+      "market_cap": 3406469702948
+    },
+    {
+      "name": "英伟达",
+      "symbol": "NVDA",
+      "price": 130.82,
+      "change": -7.99,
+      "change_percent": -5.76,
+      "change_amount": -1927.01,
+      "market_cap": 3152762000000
+    },
+    {
+      "name": "亚马逊",
+      "symbol": "AMZN",
+      "price": 255.31,
+      "change": 0.79,
+      "change_percent": 0.31,
+      "change_amount": 85.32,
+      "market_cap": 2760702340905
+    },
+    {
+      "name": "台积电",
+      "symbol": "TSM",
+      "price": 340.75,
+      "change": -17.66,
+      "change_percent": -4.93,
+      "change_amount": -916.46,
+      "market_cap": 1767290674750
+    },
+    {
+      "name": "SpaceX",
+      "symbol": "SPCX",
+      "price": 128.2,
+      "change": -3.81,
+      "change_percent": -2.89,
+      "change_amount": -518.15,
+      "market_cap": 1741092367494
+    },
+    {
+      "name": "Meta Platforms Inc-A",
+      "symbol": "META",
+      "price": 650.6,
+      "change": 24.9,
+      "change_percent": 3.98,
+      "change_amount": 646.53,
+      "market_cap": 1689114559202
+    },
+    {
+      "name": "博通",
+      "symbol": "AVGO",
+      "price": 310.34,
+      "change": -6.84,
+      "change_percent": -2.16,
+      "change_amount": -327.05,
+      "market_cap": 1481448292304
+    },
+    {
+      "name": "特斯拉",
+      "symbol": "TSLA",
+      "price": 368.08,
+      "change": -42.57,
+      "change_percent": -10.37,
+      "change_amount": -1683.29,
+      "market_cap": 1454931144764
+    },
+    {
+      "name": "礼来",
+      "symbol": "LLY",
+      "price": 1428.28,
+      "change": 4.21,
+      "change_percent": 0.3,
+      "change_amount": 40.19,
+      "market_cap": 1343642609152
+    },
+    {
+      "name": "沃尔玛",
+      "symbol": "WMT",
+      "price": 125.78,
+      "change": -0.98,
+      "change_percent": -0.77,
+      "change_amount": -77.29,
+      "market_cap": 995985143770
+    },
+    {
+      "name": "美光科技",
+      "symbol": "MU",
+      "price": 677.44,
+      "change": -49.64,
+      "change_percent": -6.83,
+      "change_amount": -636.16,
+      "market_cap": 867756140999
+    },
+    {
+      "name": "摩根大通",
+      "symbol": "JPM",
+      "price": 314.79,
+      "change": -3.06,
+      "change_percent": -0.96,
+      "change_amount": -81.03,
+      "market_cap": 835959317338
+    },
+    {
+      "name": "维萨",
+      "symbol": "V",
+      "price": 433.51,
+      "change": 2.54,
+      "change_percent": 0.59,
+      "change_amount": 45.69,
+      "market_cap": 778935156422
+    },
+    {
+      "name": "超威半导体",
+      "symbol": "AMD",
+      "price": 428.76,
+      "change": -22.38,
+      "change_percent": -4.96,
+      "change_amount": -370.64,
+      "market_cap": 710162695159
+    },
+    {
+      "name": "埃克森美孚",
+      "symbol": "XOM",
+      "price": 162.16,
+      "change": -0.14,
+      "change_percent": -0.09,
+      "change_amount": -5.96,
+      "market_cap": 661486711519
+    },
+    {
+      "name": "强生",
+      "symbol": "JNJ",
+      "price": 267.87,
+      "change": -0.42,
+      "change_percent": -0.16,
+      "change_amount": -10.33,
+      "market_cap": 644846200953
+    },
+    {
+      "name": "万事达",
+      "symbol": "MA",
+      "price": 674.6,
+      "change": 6.54,
+      "change_percent": 0.98,
+      "change_amount": 57.04,
+      "market_cap": 587695406504
+    },
+    {
+      "name": "阿斯麦",
+      "symbol": "ASML",
+      "price": 1333.6,
+      "change": 10.25,
+      "change_percent": 0.77,
+      "change_amount": 39.14,
+      "market_cap": 512235760000
+    },
+    {
+      "name": "思科",
+      "symbol": "CSCO",
+      "price": 110.67,
+      "change": 1.21,
+      "change_percent": 1.1,
+      "change_amount": 47.47,
+      "market_cap": 436291028282
+    },
+    {
+      "name": "雪佛龙",
+      "symbol": "CVX",
+      "price": 212.03,
+      "change": -0.28,
+      "change_percent": -0.13,
+      "change_amount": -5.42,
+      "market_cap": 416738187191
+    },
+    {
+      "name": "可口可乐",
+      "symbol": "KO",
+      "price": 96.35,
+      "change": 0.63,
+      "change_percent": 0.66,
+      "change_amount": 27.18,
+      "market_cap": 414488289977
+    },
+    {
+      "name": "宝洁",
+      "symbol": "PG",
+      "price": 176.77,
+      "change": 0.89,
+      "change_percent": 0.51,
+      "change_amount": 20.79,
+      "market_cap": 409714526188
+    },
+    {
+      "name": "家得宝",
+      "symbol": "HD",
+      "price": 352.14,
+      "change": -4.65,
+      "change_percent": -1.3,
+      "change_amount": -46.28,
+      "market_cap": 351383690259
+    },
+    {
+      "name": "GE航空航天",
+      "symbol": "GE",
+      "price": 332.55,
+      "change": -4.27,
+      "change_percent": -1.27,
+      "change_amount": -44.2,
+      "market_cap": 343641181329
+    },
+    {
+      "name": "联合健康",
+      "symbol": "UNH",
+      "price": 358.54,
+      "change": -1.3,
+      "change_percent": -0.36,
+      "change_amount": -11.61,
+      "market_cap": 321259946948
+    },
+    {
+      "name": "美国银行",
+      "symbol": "BAC",
+      "price": 46.55,
+      "change": -0.24,
+      "change_percent": -0.52,
+      "change_amount": -16.79,
+      "market_cap": 321239230274
+    },
+    {
+      "name": "英特尔",
+      "symbol": "INTC",
+      "price": 55.62,
+      "change": -2.9,
+      "change_percent": -4.95,
+      "change_amount": -153.94,
+      "market_cap": 295593725000
+    },
+    {
+      "name": "甲骨文",
+      "symbol": "ORCL",
+      "price": 94.81,
+      "change": -2.71,
+      "change_percent": -2.78,
+      "change_amount": -84.53,
+      "market_cap": 295589899841
+    },
+    {
+      "name": "摩根士丹利",
+      "symbol": "MS",
+      "price": 167.29,
+      "change": -2.61,
+      "change_percent": -1.54,
+      "change_amount": -40.9,
+      "market_cap": 261481608176
+    },
+    {
+      "name": "加拿大皇家银行",
+      "symbol": "RY",
+      "price": 188,
+      "change": -1.5,
+      "change_percent": -0.79,
+      "change_amount": -20.6,
+      "market_cap": 258666703548
+    },
+    {
+      "name": "卡特彼勒",
+      "symbol": "CAT",
+      "price": 563.64,
+      "change": -22.8,
+      "change_percent": -3.89,
+      "change_amount": -104.38,
+      "market_cap": 257920668204
+    },
+    {
+      "name": "丰田汽车(ADR)",
+      "symbol": "TM",
+      "price": 216.72,
+      "change": -0.49,
+      "change_percent": -0.23,
+      "change_amount": -5.89,
+      "market_cap": 255264064891
+    },
+    {
+      "name": "IBM国际商业机器",
+      "symbol": "IBM",
+      "price": 268.04,
+      "change": -2.57,
+      "change_percent": -0.95,
+      "change_amount": -24.29,
+      "market_cap": 253330180572
+    },
+    {
+      "name": "奈飞",
+      "symbol": "NFLX",
+      "price": 59.01,
+      "change": 1.03,
+      "change_percent": 1.78,
+      "change_amount": 42.38,
+      "market_cap": 242314291536
+    },
+    {
+      "name": "富国银行",
+      "symbol": "WFC",
+      "price": 79.85,
+      "change": -0.74,
+      "change_percent": -0.92,
+      "change_amount": -22.26,
+      "market_cap": 239697747812
+    },
+    {
+      "name": "高盛",
+      "symbol": "GS",
+      "price": 801.48,
+      "change": -18.02,
+      "change_percent": -2.2,
+      "change_amount": -52.01,
+      "market_cap": 231174549583
+    },
+    {
+      "name": "迪士尼",
+      "symbol": "DIS",
+      "price": 132.93,
+      "change": 2.9,
+      "change_percent": 2.23,
+      "change_amount": 49.52,
+      "market_cap": 227048383767
+    },
+    {
+      "name": "戴尔科技",
+      "symbol": "DELL",
+      "price": 334.01,
+      "change": -21.16,
+      "change_percent": -5.96,
+      "change_amount": -134.61,
+      "market_cap": 212370995691
+    },
+    {
+      "name": "美国运通",
+      "symbol": "AXP",
+      "price": 308.43,
+      "change": -0.61,
+      "change_percent": -0.2,
+      "change_amount": -4.14,
+      "market_cap": 206818358912
+    },
+    {
+      "name": "威瑞森通讯(Verizon)",
+      "symbol": "VZ",
+      "price": 48.73,
+      "change": 0.28,
+      "change_percent": 0.59,
+      "change_amount": 11.85,
+      "market_cap": 201986999905
+    },
+    {
+      "name": "麦当劳",
+      "symbol": "MCD",
+      "price": 284.11,
+      "change": -0.53,
+      "change_percent": -0.19,
+      "change_amount": -3.82,
+      "market_cap": 200520503618
+    },
+    {
+      "name": "TotalEnergies SE",
+      "symbol": "TTE",
+      "price": 88.31,
+      "change": 0.9,
+      "change_percent": 1.02,
+      "change_amount": 19.68,
+      "market_cap": 194883092922
+    },
+    {
+      "name": "花旗集团",
+      "symbol": "C",
+      "price": 115.23,
+      "change": -1.36,
+      "change_percent": -1.17,
+      "change_amount": -22.58,
+      "market_cap": 190729216724
+    },
+    {
+      "name": "百事",
+      "symbol": "PEP",
+      "price": 137.72,
+      "change": -0.45,
+      "change_percent": -0.33,
+      "change_amount": -6.28,
+      "market_cap": 189840982355
+    },
+    {
+      "name": "T-Mobile US Inc",
+      "symbol": "TMUS",
+      "price": 168.84,
+      "change": 0.67,
+      "change_percent": 0.4,
+      "change_amount": 7.12,
+      "market_cap": 178847580888
+    },
+    {
+      "name": "贝莱德",
+      "symbol": "BLK",
+      "price": 1133.33,
+      "change": -11.37,
+      "change_percent": -0.99,
+      "change_amount": -17.5,
+      "market_cap": 175012695722
+    },
+    {
+      "name": "高通",
+      "symbol": "QCOM",
+      "price": 155.96,
+      "change": -6.01,
+      "change_percent": -3.71,
+      "change_amount": -64.31,
+      "market_cap": 166877200000
+    },
+    {
+      "name": "辉瑞",
+      "symbol": "PFE",
+      "price": 28.91,
+      "change": 0.05,
+      "change_percent": 0.17,
+      "change_amount": 2.8,
+      "market_cap": 164782771421
+    },
+    {
+      "name": "康菲石油",
+      "symbol": "COP",
+      "price": 136,
+      "change": -1.32,
+      "change_percent": -0.96,
+      "change_amount": -15.59,
+      "market_cap": 160803479427
+    },
+    {
+      "name": "美国电话电报(AT&T)",
+      "symbol": "T",
+      "price": 23,
+      "change": 0.1,
+      "change_percent": 0.41,
+      "change_amount": 6.32,
+      "market_cap": 154905206592
+    },
+    {
+      "name": "索尼",
+      "symbol": "SONY",
+      "price": 26.41,
+      "change": 0.14,
+      "change_percent": 0.51,
+      "change_amount": 7.81,
+      "market_cap": 153905167827
+    },
+    {
+      "name": "赛富时",
+      "symbol": "CRM",
+      "price": 180.16,
+      "change": -0.07,
+      "change_percent": -0.04,
+      "change_amount": -0.57,
+      "market_cap": 143407360000
+    },
+    {
+      "name": "洛克希德马丁",
+      "symbol": "LMT",
+      "price": 618.45,
+      "change": -8.66,
+      "change_percent": -1.38,
+      "change_amount": -20,
+      "market_cap": 142864819608
+    },
+    {
+      "name": "瑞银集团",
+      "symbol": "UBS",
+      "price": 44.1,
+      "change": -0.29,
+      "change_percent": -0.65,
+      "change_amount": -8.74,
+      "market_cap": 133634284220
+    },
+    {
+      "name": "波音",
+      "symbol": "BA",
+      "price": 165.02,
+      "change": -4.47,
+      "change_percent": -2.64,
+      "change_amount": -35.47,
+      "market_cap": 130770089099
+    },
+    {
+      "name": "优步",
+      "symbol": "UBER",
+      "price": 63.87,
+      "change": -0.69,
+      "change_percent": -1.08,
+      "change_amount": -14.24,
+      "market_cap": 130405820241
+    },
+    {
+      "name": "星巴克",
+      "symbol": "SBUX",
+      "price": 109.24,
+      "change": -0.13,
+      "change_percent": -0.12,
+      "change_amount": -1.5,
+      "market_cap": 124544524000
+    },
+    {
+      "name": "纽蒙特",
+      "symbol": "NEM",
+      "price": 112.53,
+      "change": -1.9,
+      "change_percent": -1.66,
+      "change_amount": -19.73,
+      "market_cap": 116945605074
+    },
+    {
+      "name": "英国石油",
+      "symbol": "BP",
+      "price": 44.46,
+      "change": 0.23,
+      "change_percent": 0.52,
+      "change_amount": 6.02,
+      "market_cap": 116384376591
+    },
+    {
+      "name": "西部数据",
+      "symbol": "WDC",
+      "price": 298.84,
+      "change": -16.8,
+      "change_percent": -5.32,
+      "change_amount": -62.88,
+      "market_cap": 111862765708
+    },
+    {
+      "name": "力拓",
+      "symbol": "RIO",
+      "price": 79.92,
+      "change": -0.35,
+      "change_percent": -0.44,
+      "change_amount": -4.43,
+      "market_cap": 100322886530
+    },
+    {
+      "name": "瓦莱罗能源",
+      "symbol": "VLO",
+      "price": 350.85,
+      "change": -5.53,
+      "change_percent": -1.55,
+      "change_amount": -15.4,
+      "market_cap": 97846591740
+    },
+    {
+      "name": "Phillips 66",
+      "symbol": "PSX",
+      "price": 250.15,
+      "change": -1.68,
+      "change_percent": -0.67,
+      "change_amount": -6.58,
+      "market_cap": 97576601354
+    },
+    {
+      "name": "法拉利",
+      "symbol": "RACE",
+      "price": 411.51,
+      "change": 6.29,
+      "change_percent": 1.55,
+      "change_amount": 14.58,
+      "market_cap": 95502991836
+    },
+    {
+      "name": "黑石集团",
+      "symbol": "BX",
+      "price": 119.54,
+      "change": -2.34,
+      "change_percent": -1.92,
+      "change_amount": -17.58,
+      "market_cap": 89788324994
+    },
+    {
+      "name": "康卡斯特",
+      "symbol": "CMCSA",
+      "price": 25.18,
+      "change": 0.73,
+      "change_percent": 2.99,
+      "change_amount": 25.95,
+      "market_cap": 89414339515
+    },
+    {
+      "name": "穆迪",
+      "symbol": "MCO",
+      "price": 496.93,
+      "change": 5.36,
+      "change_percent": 1.09,
+      "change_amount": 9.24,
+      "market_cap": 85682699068
+    },
+    {
+      "name": "奥多比",
+      "symbol": "ADBE",
+      "price": 214.88,
+      "change": -3.72,
+      "change_percent": -1.7,
+      "change_amount": -14.46,
+      "market_cap": 83631296000
+    },
+    {
+      "name": "塔吉特",
+      "symbol": "TGT",
+      "price": 178.71,
+      "change": 1.87,
+      "change_percent": 1.06,
+      "change_amount": 8.49,
+      "market_cap": 80909547661
+    },
+    {
+      "name": "高露洁",
+      "symbol": "CL",
+      "price": 98.69,
+      "change": -0.4,
+      "change_percent": -0.4,
+      "change_amount": -3.15,
+      "market_cap": 78446730825
+    },
+    {
+      "name": "巴克莱",
+      "symbol": "BCS",
+      "price": 21.47,
+      "change": 0.01,
+      "change_percent": 0.05,
+      "change_amount": 0.36,
+      "market_cap": 71219242834
+    },
+    {
+      "name": "通用汽车",
+      "symbol": "GM",
+      "price": 84.34,
+      "change": -0.05,
+      "change_percent": -0.06,
+      "change_amount": -0.43,
+      "market_cap": 71144958336
+    },
+    {
+      "name": "斯伦贝谢",
+      "symbol": "SLB",
+      "price": 47.35,
+      "change": -1.08,
+      "change_percent": -2.23,
+      "change_amount": -15.94,
+      "market_cap": 69890002176
+    },
+    {
+      "name": "恩智浦半导体",
+      "symbol": "NXPI",
+      "price": 258.28,
+      "change": -10.32,
+      "change_percent": -3.84,
+      "change_amount": -26,
+      "market_cap": 65100245741
+    },
+    {
+      "name": "德意志银行",
+      "symbol": "DB",
+      "price": 33.09,
+      "change": 0.57,
+      "change_percent": 1.75,
+      "change_amount": 10.56,
+      "market_cap": 61352169000
+    },
+    {
+      "name": "纽柯钢铁",
+      "symbol": "NUE",
+      "price": 266.49,
+      "change": -7.67,
+      "change_percent": -2.8,
+      "change_amount": -17.26,
+      "market_cap": 59945373729
+    },
+    {
+      "name": "达美航空",
+      "symbol": "DAL",
+      "price": 80.6,
+      "change": -2.78,
+      "change_percent": -3.33,
+      "change_amount": -18.26,
+      "market_cap": 53027737828
+    },
+    {
+      "name": "耐克",
+      "symbol": "NKE",
+      "price": 34.18,
+      "change": -0.56,
+      "change_percent": -1.61,
+      "change_amount": -8.31,
+      "market_cap": 50767855775
+    },
+    {
+      "name": "福特汽车",
+      "symbol": "F",
+      "price": 12.12,
+      "change": 0.14,
+      "change_percent": 1.17,
+      "change_amount": 5.6,
+      "market_cap": 48397795688
+    },
+    {
+      "name": "易趣",
+      "symbol": "EBAY",
+      "price": 109.48,
+      "change": 1.47,
+      "change_percent": 1.36,
+      "change_amount": 6.45,
+      "market_cap": 48061720000
+    },
+    {
+      "name": "PayPal Holdings Inc",
+      "symbol": "PYPL",
+      "price": 57.84,
+      "change": 0.34,
+      "change_percent": 0.58,
+      "change_amount": 2.77,
+      "market_cap": 48049429248
+    },
+    {
+      "name": "汤森路透",
+      "symbol": "TRI",
+      "price": 109.88,
+      "change": -0.39,
+      "change_percent": -0.35,
+      "change_amount": -1.67,
+      "market_cap": 47628460086
+    },
+    {
+      "name": "本田汽车",
+      "symbol": "HMC",
+      "price": 34.89,
+      "change": 0.32,
+      "change_percent": 0.93,
+      "change_amount": 4.17,
+      "market_cap": 45275787768
+    },
+    {
+      "name": "Yum! Brands Inc",
+      "symbol": "YUM",
+      "price": 167.31,
+      "change": -1.29,
+      "change_percent": -0.77,
+      "change_amount": -3.48,
+      "market_cap": 44882355903
+    },
+    {
+      "name": "诺基亚",
+      "symbol": "NOK",
+      "price": 7.76,
+      "change": -0.16,
+      "change_percent": -2.05,
+      "change_amount": -9.31,
+      "market_cap": 44548295562
+    },
+    {
+      "name": "淡水河谷",
+      "symbol": "VALE",
+      "price": 10.22,
+      "change": -0.01,
+      "change_percent": -0.1,
+      "change_amount": -0.44,
+      "market_cap": 43493895642
+    },
+    {
+      "name": "美国国际集团",
+      "symbol": "AIG",
+      "price": 79.05,
+      "change": -1.21,
+      "change_percent": -1.5,
+      "change_amount": -6.24,
+      "market_cap": 40980001112
+    },
+    {
+      "name": "爱立信",
+      "symbol": "ERIC",
+      "price": 10.43,
+      "change": 0.09,
+      "change_percent": 0.82,
+      "change_amount": 2.75,
+      "market_cap": 33755493204
+    },
+    {
+      "name": "沃达丰",
+      "symbol": "VOD",
+      "price": 14.04,
+      "change": 0.3,
+      "change_percent": 2.22,
+      "change_amount": 7.06,
+      "market_cap": 32520042099
+    },
+    {
+      "name": "福克斯-A",
+      "symbol": "FOXA",
+      "price": 69.8,
+      "change": 1.43,
+      "change_percent": 2.09,
+      "change_amount": 6.02,
+      "market_cap": 29441738697
+    },
+    {
+      "name": "惠普",
+      "symbol": "HPQ",
+      "price": 31.23,
+      "change": -0.27,
+      "change_percent": -0.86,
+      "change_amount": -2.4,
+      "market_cap": 27663958634
+    },
+    {
+      "name": "福克斯-B",
+      "symbol": "FOX",
+      "price": 62.44,
+      "change": 1.13,
+      "change_percent": 1.84,
+      "change_amount": 4.75,
+      "market_cap": 26337280290
+    },
+    {
+      "name": "哈里伯顿",
+      "symbol": "HAL",
+      "price": 31.3,
+      "change": -0.36,
+      "change_percent": -1.14,
+      "change_amount": -2.99,
+      "market_cap": 25889054505
+    },
+    {
+      "name": "陶氏",
+      "symbol": "DOW",
+      "price": 28.78,
+      "change": -0.66,
+      "change_percent": -2.24,
+      "change_amount": -4.77,
+      "market_cap": 20833321283
+    },
+    {
+      "name": "华纳音乐",
+      "symbol": "WMG",
+      "price": 33.78,
+      "change": 0.59,
+      "change_percent": 1.78,
+      "change_amount": 3.11,
+      "market_cap": 17768838079
+    },
+    {
+      "name": "Pinterest Inc-A",
+      "symbol": "PINS",
+      "price": 20.26,
+      "change": -0.58,
+      "change_percent": -2.78,
+      "change_amount": -3.32,
+      "market_cap": 11619268838
+    },
+    {
+      "name": "Dropbox Inc-A",
+      "symbol": "DBX",
+      "price": 38.02,
+      "change": 0.16,
+      "change_percent": 0.42,
+      "change_amount": 0.36,
+      "market_cap": 8499636494
+    },
+    {
+      "name": "Lyft Inc-A",
+      "symbol": "LYFT",
+      "price": 16.55,
+      "change": -0.28,
+      "change_percent": -1.66,
+      "change_amount": -1.06,
+      "market_cap": 6254183285
+    },
+    {
+      "name": "IMAX Corp",
+      "symbol": "IMAX",
+      "price": 48.96,
+      "change": -1.2,
+      "change_percent": -2.39,
+      "change_amount": -0.66,
+      "market_cap": 2702734033
+    },
+    {
+      "name": "Gold.com Inc",
+      "symbol": "GOLD",
+      "price": 40.94,
+      "change": -0.29,
+      "change_percent": -0.7,
+      "change_amount": -0.08,
+      "market_cap": 1193701786
+    }
+  ]
+}
