@@ -1,144 +1,144 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-14T08:05:17.792688",
+  "generated_at": "2026-12-15T08:05:18.153534",
   "assets": [
     {
       "type": "horizontal_bar",
       "title": "全球主要资产标的表现排名",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "data": [
         {
-          "name": "布伦特原油",
-          "value": -5.7,
-          "direction": "down",
-          "close": 84.47,
-          "category": "能源"
-        },
-        {
-          "name": "WTI原油",
-          "value": -5.46,
-          "direction": "down",
-          "close": 76.919,
-          "category": "能源"
-        },
-        {
-          "name": "日经225指数",
-          "value": -3.63,
-          "direction": "down",
-          "close": 57747.55,
-          "category": "股指"
-        },
-        {
-          "name": "沪铜主力",
-          "value": -1.88,
-          "direction": "down",
-          "close": 92180,
-          "category": "金属"
-        },
-        {
           "name": "现货白银",
-          "value": 1.59,
-          "direction": "up",
-          "close": 43.839,
+          "value": -4.26,
+          "direction": "down",
+          "close": 41.972,
           "category": "贵金属"
         },
         {
           "name": "铁矿石主力",
-          "value": -1.32,
+          "value": -2.29,
           "direction": "down",
-          "close": 633.5,
+          "close": 619,
           "category": "金属"
+        },
+        {
+          "name": "日经225指数",
+          "value": 1.76,
+          "direction": "up",
+          "close": 58763.68,
+          "category": "股指"
         },
         {
           "name": "现货黄金",
-          "value": 1.27,
-          "direction": "up",
-          "close": 3729.7,
+          "value": -1.69,
+          "direction": "down",
+          "close": 3666.52,
           "category": "贵金属"
         },
         {
-          "name": "香港恒生指数",
-          "value": -1.11,
+          "name": "沪铜主力",
+          "value": -1.26,
           "direction": "down",
-          "close": 22178,
-          "category": "股指"
-        },
-        {
-          "name": "深证成指",
-          "value": -1.03,
-          "direction": "down",
-          "close": 10684.36,
-          "category": "股指"
-        },
-        {
-          "name": "螺纹钢主力",
-          "value": -0.87,
-          "direction": "down",
-          "close": 2969,
+          "close": 91020,
           "category": "金属"
         },
         {
-          "name": "上证指数",
-          "value": -0.65,
+          "name": "标普500指数",
+          "value": -1.08,
           "direction": "down",
-          "close": 3629.1,
-          "category": "股指"
-        },
-        {
-          "name": "道琼斯工业指数",
-          "value": -0.31,
-          "direction": "down",
-          "close": 48993.88,
+          "close": 6987.49,
           "category": "股指"
         },
         {
           "name": "澳元/美元",
-          "value": 0.29,
-          "direction": "up",
-          "close": 0.65228,
+          "value": -1.07,
+          "direction": "down",
+          "close": 0.64529,
           "category": "货币"
         },
         {
-          "name": "标普500指数",
-          "value": 0.21,
-          "direction": "up",
-          "close": 7064.05,
+          "name": "螺纹钢主力",
+          "value": -1.04,
+          "direction": "down",
+          "close": 2938,
+          "category": "金属"
+        },
+        {
+          "name": "道琼斯工业指数",
+          "value": -1.01,
+          "direction": "down",
+          "close": 48499.43,
           "category": "股指"
         },
         {
-          "name": "欧元/美元",
-          "value": 0.19,
+          "name": "深证成指",
+          "value": 0.6,
           "direction": "up",
-          "close": 1.0782,
+          "close": 10748.88,
+          "category": "股指"
+        },
+        {
+          "name": "香港恒生指数",
+          "value": 0.53,
+          "direction": "up",
+          "close": 22296.5,
+          "category": "股指"
+        },
+        {
+          "name": "英镑/美元",
+          "value": -0.53,
+          "direction": "down",
+          "close": 1.28453,
           "category": "货币"
         },
         {
+          "name": "WTI原油",
+          "value": 0.49,
+          "direction": "up",
+          "close": 77.295,
+          "category": "能源"
+        },
+        {
           "name": "美元指数",
-          "value": -0.17,
+          "value": 0.4,
+          "direction": "up",
+          "close": 105.925,
+          "category": "货币"
+        },
+        {
+          "name": "欧元/美元",
+          "value": -0.37,
           "direction": "down",
-          "close": 105.504,
+          "close": 1.0742,
           "category": "货币"
         },
         {
           "name": "美元/日元",
-          "value": -0.11,
-          "direction": "down",
-          "close": 161.394,
-          "category": "货币"
-        },
-        {
-          "name": "英镑/美元",
-          "value": 0.05,
+          "value": 0.25,
           "direction": "up",
-          "close": 1.29137,
+          "close": 161.794,
           "category": "货币"
         },
         {
           "name": "美元/人民币",
-          "value": 0.03,
+          "value": 0.2,
           "direction": "up",
-          "close": 6.68376,
+          "close": 6.69694,
           "category": "货币"
+        },
+        {
+          "name": "上证指数",
+          "value": 0.1,
+          "direction": "up",
+          "close": 3632.59,
+          "category": "股指"
+        },
+        {
+          "name": "布伦特原油",
+          "value": 0.0,
+          "direction": "up",
+          "close": 84.47,
+          "category": "能源"
         }
       ]
     }
