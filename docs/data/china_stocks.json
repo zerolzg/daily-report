@@ -1,465 +1,474 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-15T08:05:19.704632",
+  "generated_at": "2026-12-16T08:05:19.253668",
   "stocks": [
     {
       "name": "阿里巴巴",
       "symbol": "BABA",
-      "price": 85.35,
-      "change": -1.87,
-      "change_percent": -2.14,
-      "change_amount": -46.47,
-      "market_cap": 212480543885
+      "price": 82.88,
+      "change": -2.47,
+      "change_percent": -2.89,
+      "change_amount": -61.4,
+      "market_cap": 206331429141
     },
     {
       "name": "拼多多",
       "symbol": "PDD",
-      "price": 86.05,
-      "change": -5.47,
-      "change_percent": -5.98,
-      "change_amount": -77.91,
-      "market_cap": 122483265555
+      "price": 87.44,
+      "change": 1.36,
+      "change_percent": 1.58,
+      "change_amount": 19.37,
+      "market_cap": 124461786637
     },
     {
       "name": "网易",
       "symbol": "NTES",
-      "price": 108.55,
-      "change": -1.69,
-      "change_percent": -1.53,
-      "change_amount": -10.8,
-      "market_cap": 69494343737
+      "price": 108.66,
+      "change": 0.07,
+      "change_percent": 0.06,
+      "change_amount": 0.42,
+      "market_cap": 69562779531
     },
     {
       "name": "京东",
       "symbol": "JD",
-      "price": 26.8,
-      "change": -0.45,
-      "change_percent": -1.65,
-      "change_amount": -6.06,
-      "market_cap": 36059400000
+      "price": 26.58,
+      "change": -0.22,
+      "change_percent": -0.82,
+      "change_amount": -2.96,
+      "market_cap": 35763390000
     },
     {
       "name": "携程",
       "symbol": "TCOM",
-      "price": 43.43,
-      "change": -0.83,
-      "change_percent": -1.88,
-      "change_amount": -5.23,
-      "market_cap": 27348097791
+      "price": 42.9,
+      "change": -0.55,
+      "change_percent": -1.27,
+      "change_amount": -3.47,
+      "market_cap": 27014354024
     },
     {
       "name": "百度",
       "symbol": "BIDU",
-      "price": 63.98,
-      "change": -1.86,
-      "change_percent": -2.83,
-      "change_amount": -6.38,
-      "market_cap": 21879067550
+      "price": 62.33,
+      "change": -1.68,
+      "change_percent": -2.62,
+      "change_amount": -5.73,
+      "market_cap": 21313421425
     },
     {
       "name": "贝壳",
       "symbol": "BEKE",
-      "price": 18.56,
-      "change": -0.6,
-      "change_percent": -3.13,
-      "change_amount": -6.79,
-      "market_cap": 21047441601
-    },
-    {
-      "name": "百胜中国",
-      "symbol": "YUMC",
-      "price": 52.49,
-      "change": 0.24,
-      "change_percent": 0.47,
-      "change_amount": 0.82,
-      "market_cap": 17598977150
+      "price": 18.59,
+      "change": 0.04,
+      "change_percent": 0.19,
+      "change_amount": 0.4,
+      "market_cap": 21075792142
     },
     {
       "name": "腾讯音乐",
       "symbol": "TME",
-      "price": 10.51,
-      "change": -0.08,
-      "change_percent": -0.76,
-      "change_amount": -1.32,
-      "market_cap": 17349930612
+      "price": 10.66,
+      "change": 0.17,
+      "change_percent": 1.57,
+      "change_amount": 2.72,
+      "market_cap": 17605804946
+    },
+    {
+      "name": "百胜中国",
+      "symbol": "YUMC",
+      "price": 52.44,
+      "change": -0.06,
+      "change_percent": -0.11,
+      "change_amount": -0.19,
+      "market_cap": 17580538370
     },
     {
       "name": "中通快递",
       "symbol": "ZTO",
-      "price": 20.89,
-      "change": -0.15,
-      "change_percent": -0.74,
-      "change_amount": -1.16,
-      "market_cap": 15647245824
+      "price": 20.68,
+      "change": -0.21,
+      "change_percent": -1.03,
+      "change_amount": -1.61,
+      "market_cap": 15489987072
     },
     {
       "name": "富途控股",
       "symbol": "FUTU",
-      "price": 88.33,
-      "change": -1.05,
-      "change_percent": -1.17,
-      "change_amount": -1.47,
-      "market_cap": 12383379092
+      "price": 87.36,
+      "change": -1.01,
+      "change_percent": -1.14,
+      "change_amount": -1.41,
+      "market_cap": 12247390439
     },
     {
       "name": "理想汽车",
       "symbol": "LI",
-      "price": 11.95,
-      "change": 0.46,
-      "change_percent": 4.0,
-      "change_amount": 4.73,
-      "market_cap": 12315845163
+      "price": 11.78,
+      "change": -0.17,
+      "change_percent": -1.42,
+      "change_amount": -1.74,
+      "market_cap": 12135487598
     },
     {
       "name": "小鹏集团",
       "symbol": "XPEV",
-      "price": 9.21,
-      "change": 0.3,
-      "change_percent": 3.42,
-      "change_amount": 2.91,
-      "market_cap": 8841465870
+      "price": 8.91,
+      "change": -0.31,
+      "change_percent": -3.36,
+      "change_amount": -2.96,
+      "market_cap": 8548829181
     },
     {
       "name": "新东方",
       "symbol": "EDU",
-      "price": 46.7,
-      "change": -0.41,
-      "change_percent": -0.87,
-      "change_amount": -0.68,
-      "market_cap": 7755566150
+      "price": 46.23,
+      "change": -0.48,
+      "change_percent": -1.04,
+      "change_amount": -0.81,
+      "market_cap": 7678342633
     },
     {
       "name": "蔚来",
       "symbol": "NIO",
-      "price": 2.76,
-      "change": 0.13,
-      "change_percent": 4.94,
-      "change_amount": 3.25,
-      "market_cap": 6915640981
+      "price": 2.57,
+      "change": -0.19,
+      "change_percent": -6.88,
+      "change_amount": -4.73,
+      "market_cap": 6439564247
     },
     {
       "name": "唯品会",
       "symbol": "VIPS",
-      "price": 12.33,
-      "change": -0.28,
-      "change_percent": -2.22,
-      "change_amount": -1.29,
-      "market_cap": 5721120000
+      "price": 11.91,
+      "change": -0.41,
+      "change_percent": -3.37,
+      "change_amount": -1.92,
+      "market_cap": 5528560000
     },
     {
       "name": "好未来",
       "symbol": "TAL2",
-      "price": 9.89,
-      "change": -0.01,
-      "change_percent": -0.15,
-      "change_amount": -0.08,
-      "market_cap": 5488220038
+      "price": 9.73,
+      "change": -0.16,
+      "change_percent": -1.61,
+      "change_amount": -0.88,
+      "market_cap": 5397258129
     },
     {
       "name": "哔哩哔哩",
       "symbol": "BILI",
-      "price": 12.93,
-      "change": 0.15,
-      "change_percent": 1.21,
-      "change_amount": 0.62,
-      "market_cap": 5167914500
+      "price": 12.82,
+      "change": -0.11,
+      "change_percent": -0.85,
+      "change_amount": -0.44,
+      "market_cap": 5125931442
     },
     {
       "name": "名创优品",
       "symbol": "MNSO",
-      "price": 10.32,
-      "change": 0.25,
-      "change_percent": 2.48,
-      "change_amount": 0.75,
-      "market_cap": 3132226938
+      "price": 10.24,
+      "change": -0.09,
+      "change_percent": -0.87,
+      "change_amount": -0.27,
+      "market_cap": 3107946109
     },
     {
       "name": "再鼎医药",
       "symbol": "ZLAB",
-      "price": 24.16,
-      "change": 0.02,
-      "change_percent": 0.08,
-      "change_amount": 0.02,
-      "market_cap": 3040120520
+      "price": 24.24,
+      "change": 0.05,
+      "change_percent": 0.21,
+      "change_amount": 0.06,
+      "market_cap": 3050187145
     },
     {
       "name": "汽车之家",
       "symbol": "ATHM",
-      "price": 22.86,
-      "change": 0.27,
-      "change_percent": 1.2,
-      "change_amount": 0.31,
-      "market_cap": 2632807025
+      "price": 23.01,
+      "change": 0.11,
+      "change_percent": 0.48,
+      "change_amount": 0.13,
+      "market_cap": 2650082662
     },
     {
       "name": "金山云",
       "symbol": "KC",
-      "price": 6.97,
-      "change": -0.15,
-      "change_percent": -2.17,
-      "change_amount": -0.49,
-      "market_cap": 2163689108
-    },
-    {
-      "name": "雾芯科技",
-      "symbol": "RLX",
-      "price": 1.7,
-      "change": 0.01,
-      "change_percent": 0.59,
-      "change_amount": 0.12,
-      "market_cap": 2077832759
+      "price": 6.83,
+      "change": -0.14,
+      "change_percent": -2.08,
+      "change_amount": -0.45,
+      "market_cap": 2120260223
     },
     {
       "name": "网易有道",
       "symbol": "DAO",
-      "price": 16.77,
-      "change": -0.4,
-      "change_percent": -2.33,
-      "change_amount": -0.48,
-      "market_cap": 2023042762
+      "price": 17.17,
+      "change": 0.15,
+      "change_percent": 0.88,
+      "change_amount": 0.18,
+      "market_cap": 2071296614
+    },
+    {
+      "name": "雾芯科技",
+      "symbol": "RLX",
+      "price": 1.66,
+      "change": -0.04,
+      "change_percent": -2.65,
+      "change_amount": -0.54,
+      "market_cap": 2022831303
     },
     {
       "name": "微博",
       "symbol": "WB",
-      "price": 5.18,
-      "change": -0.05,
-      "change_percent": -0.96,
-      "change_amount": -0.13,
-      "market_cap": 1272583923
-    },
-    {
-      "name": "老虎证券",
-      "symbol": "TIGR",
-      "price": 4.5,
-      "change": -0.01,
-      "change_percent": -0.11,
-      "change_amount": -0.01,
-      "market_cap": 804271295
+      "price": 5.08,
+      "change": -0.1,
+      "change_percent": -2.02,
+      "change_amount": -0.25,
+      "market_cap": 1249245029
     },
     {
       "name": "奇富科技",
       "symbol": "QFIN",
-      "price": 6.42,
-      "change": 0.38,
-      "change_percent": 6.21,
-      "change_amount": 0.47,
-      "market_cap": 780575243
+      "price": 6.74,
+      "change": 0.32,
+      "change_percent": 4.91,
+      "change_amount": 0.37,
+      "market_cap": 819512746
+    },
+    {
+      "name": "老虎证券",
+      "symbol": "TIGR",
+      "price": 4.42,
+      "change": -0.07,
+      "change_percent": -1.45,
+      "change_amount": -0.12,
+      "market_cap": 791746492
     },
     {
       "name": "陆金所控股",
       "symbol": "LU",
-      "price": 8.07,
-      "change": -0.3,
-      "change_percent": -3.64,
-      "change_amount": -0.26,
-      "market_cap": 699855420
+      "price": 8.3,
+      "change": 0.27,
+      "change_percent": 3.36,
+      "change_amount": 0.23,
+      "market_cap": 719347369
     },
     {
       "name": "挚文集团",
       "symbol": "MOMO",
-      "price": 4.01,
-      "change": -0.03,
-      "change_percent": -0.62,
-      "change_amount": -0.04,
-      "market_cap": 565020724
+      "price": 4,
+      "change": -0.01,
+      "change_percent": -0.25,
+      "change_amount": -0.02,
+      "market_cap": 562909812
     },
     {
       "name": "爱奇艺",
       "symbol": "IQ",
-      "price": 5.3,
-      "change": -0.72,
-      "change_percent": -12.0,
-      "change_amount": -0.68,
-      "market_cap": 511463110
+      "price": 5.2,
+      "change": -0.1,
+      "change_percent": -1.89,
+      "change_amount": -0.1,
+      "market_cap": 501909365
     },
     {
       "name": "虎牙",
       "symbol": "HUYA",
-      "price": 1.97,
-      "change": -0.06,
-      "change_percent": -2.96,
-      "change_amount": -0.12,
-      "market_cap": 437820073
+      "price": 1.98,
+      "change": 0.01,
+      "change_percent": 0.51,
+      "change_amount": 0.02,
+      "market_cap": 440042510
     },
     {
       "name": "高途",
       "symbol": "GOTU",
-      "price": 1.79,
-      "change": 0.09,
-      "change_percent": 5.29,
-      "change_amount": 0.2,
-      "market_cap": 417527724
+      "price": 1.77,
+      "change": -0.03,
+      "change_percent": -1.67,
+      "change_amount": -0.07,
+      "market_cap": 412862610
     },
     {
       "name": "诺亚控股",
       "symbol": "NOAH",
-      "price": 4.98,
-      "change": 0.01,
-      "change_percent": 0.2,
-      "change_amount": 0.01,
-      "market_cap": 341855900
+      "price": 4.87,
+      "change": -0.12,
+      "change_percent": -2.4,
+      "change_amount": -0.07,
+      "market_cap": 334304866
     },
     {
       "name": "搜狐",
       "symbol": "SOHU",
-      "price": 12.01,
-      "change": -0.2,
-      "change_percent": -1.64,
-      "change_amount": -0.05,
-      "market_cap": 313088954
+      "price": 11.98,
+      "change": -0.14,
+      "change_percent": -1.14,
+      "change_amount": -0.03,
+      "market_cap": 312361629
     },
     {
       "name": "逸仙电商",
       "symbol": "YSG",
-      "price": 2.46,
-      "change": -0.1,
-      "change_percent": -3.91,
-      "change_amount": -0.08,
-      "market_cap": 225269320
+      "price": 2.49,
+      "change": 0.05,
+      "change_percent": 2.05,
+      "change_amount": 0.04,
+      "market_cap": 228016506
     },
     {
       "name": "新氧",
       "symbol": "SY",
-      "price": 2.07,
-      "change": -0.08,
-      "change_percent": -3.72,
-      "change_amount": -0.08,
-      "market_cap": 208271554
-    },
-    {
-      "name": "迅雷",
-      "symbol": "XNET",
-      "price": 3.13,
-      "change": -0.02,
-      "change_percent": -0.63,
-      "change_amount": -0.01,
-      "market_cap": 192037316
+      "price": 2.08,
+      "change": 0,
+      "change_percent": 0.0,
+      "change_amount": 0,
+      "market_cap": 209277697
     },
     {
       "name": "宝尊电商",
       "symbol": "BZUN",
-      "price": 3.2,
-      "change": -0.01,
-      "change_percent": -0.31,
-      "change_amount": -0.01,
-      "market_cap": 185278957
+      "price": 3.31,
+      "change": 0.12,
+      "change_percent": 3.76,
+      "change_amount": 0.07,
+      "market_cap": 191582512
+    },
+    {
+      "name": "迅雷",
+      "symbol": "XNET",
+      "price": 3.05,
+      "change": -0.09,
+      "change_percent": -2.87,
+      "change_amount": -0.06,
+      "market_cap": 187129014
     },
     {
       "name": "优信",
       "symbol": "UXIN",
-      "price": 8.11,
-      "change": 0.06,
-      "change_percent": 0.72,
-      "change_amount": 0.01,
-      "market_cap": 178359996
+      "price": 8,
+      "change": 0.1,
+      "change_percent": 1.24,
+      "change_amount": 0.02,
+      "market_cap": 175984209
     },
     {
       "name": "开心汽车",
       "symbol": "KXIN",
-      "price": 3.15,
-      "change": 0.01,
-      "change_percent": 0.32,
-      "change_amount": 0,
-      "market_cap": 142622911
+      "price": 3.28,
+      "change": 0.21,
+      "change_percent": 6.84,
+      "change_amount": 0.06,
+      "market_cap": 148513651
     },
     {
       "name": "乐信",
       "symbol": "LX",
-      "price": 8.29,
-      "change": 0.47,
-      "change_percent": 6.07,
+      "price": 8.86,
+      "change": 0.57,
+      "change_percent": 6.91,
       "change_amount": 0.06,
-      "market_cap": 136593000
+      "market_cap": 146035368
     },
     {
       "name": "小牛电动",
       "symbol": "NIU",
-      "price": 1.25,
-      "change": -0.07,
-      "change_percent": -4.94,
-      "change_amount": -0.05,
-      "market_cap": 98045110
+      "price": 1.34,
+      "change": 0.1,
+      "change_percent": 8.06,
+      "change_amount": 0.07,
+      "market_cap": 105104358
     },
     {
       "name": "斗鱼",
       "symbol": "DOYU",
-      "price": 3.14,
-      "change": 0.01,
-      "change_percent": 0.32,
-      "change_amount": 0,
-      "market_cap": 94761617
+      "price": 3,
+      "change": -0.14,
+      "change_percent": -4.46,
+      "change_amount": -0.05,
+      "market_cap": 90536577
     },
     {
       "name": "云米",
       "symbol": "VIOT",
-      "price": 1.26,
-      "change": -0.02,
-      "change_percent": -1.56,
-      "change_amount": -0.02,
-      "market_cap": 83095183
+      "price": 1.29,
+      "change": 0.03,
+      "change_percent": 2.38,
+      "change_amount": 0.02,
+      "market_cap": 85073639
     },
     {
       "name": "猎豹移动",
       "symbol": "CMCM",
-      "price": 1.58,
-      "change": -0.04,
-      "change_percent": -2.16,
-      "change_amount": 0,
-      "market_cap": 49413703
+      "price": 1.63,
+      "change": 0.05,
+      "change_percent": 3.16,
+      "change_amount": 0.03,
+      "market_cap": 50816615
     },
     {
       "name": "第九城市",
       "symbol": "NCTY",
-      "price": 2.52,
-      "change": -0.12,
-      "change_percent": -4.55,
+      "price": 2.53,
+      "change": 0,
+      "change_percent": 0.0,
       "change_amount": 0,
-      "market_cap": 45513303
+      "market_cap": 45693911
     },
     {
       "name": "途牛",
       "symbol": "TOUR",
-      "price": 3.82,
-      "change": 0.04,
-      "change_percent": 1.06,
+      "price": 3.84,
+      "change": 0.02,
+      "change_percent": 0.52,
       "change_amount": 0,
-      "market_cap": 41499550
+      "market_cap": 41716825
     },
     {
       "name": "华米科技",
       "symbol": "ZEPP",
-      "price": 2.7,
-      "change": 0,
-      "change_percent": 0.0,
+      "price": 2.54,
+      "change": -0.12,
+      "change_percent": -4.7,
       "change_amount": 0,
-      "market_cap": 39595449
+      "market_cap": 37175727
     },
     {
       "name": "极光",
       "symbol": "JG",
-      "price": 6.01,
-      "change": -0.28,
-      "change_percent": -4.45,
+      "price": 6.23,
+      "change": 0.22,
+      "change_percent": 3.66,
       "change_amount": 0,
-      "market_cap": 35572485
+      "market_cap": 36874639
     },
     {
       "name": "宜人智科",
       "symbol": "YRD",
-      "price": 3.35,
-      "change": 0.13,
-      "change_percent": 3.91,
+      "price": 3.02,
+      "change": -0.09,
+      "change_percent": -2.74,
       "change_amount": 0,
-      "market_cap": 29299886
+      "market_cap": 26377771
+    },
+    {
+      "name": "房多多",
+      "symbol": "DUO",
+      "price": 5.7,
+      "change": 0.91,
+      "change_percent": 18.9,
+      "change_amount": 0,
+      "market_cap": 21968741
     },
     {
       "name": "易电行",
       "symbol": "EZGO",
-      "price": 4.81,
-      "change": -0.57,
-      "change_percent": -10.59,
+      "price": 5.13,
+      "change": 0.37,
+      "change_percent": 7.77,
       "change_amount": 0,
-      "market_cap": 20532207
+      "market_cap": 21898175
     },
     {
       "name": "玖富",
@@ -471,22 +480,13 @@
       "market_cap": 20014666
     },
     {
-      "name": "房多多",
-      "symbol": "DUO",
-      "price": 4.7,
-      "change": 0.41,
-      "change_percent": 9.56,
-      "change_amount": 0,
-      "market_cap": 18117754
-    },
-    {
       "name": "蘑菇街",
       "symbol": "MOGU",
-      "price": 1.85,
-      "change": -0.12,
-      "change_percent": -6.33,
+      "price": 1.89,
+      "change": 0.04,
+      "change_percent": 2.11,
       "change_amount": 0,
-      "market_cap": 15139092
+      "market_cap": 15458240
     }
   ]
 }
