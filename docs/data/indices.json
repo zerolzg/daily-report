@@ -1,97 +1,97 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-17T08:05:18.045825",
+  "generated_at": "2026-12-18T08:05:17.848356",
   "regions": {
     "A股": [
       {
         "name": "上证指数",
-        "close": 3622.139,
-        "change": -0.14955765222410747,
-        "change_amount": "-5.43"
+        "close": 3616.0424,
+        "change": -0.16831491005729785,
+        "change_amount": "-6.10"
       },
       {
         "name": "深证成指",
-        "close": 10806.1919,
-        "change": 0.3186392407222508,
-        "change_amount": "34.32"
+        "close": 10813.2282,
+        "change": 0.06511359473451286,
+        "change_amount": "7.04"
       },
       {
         "name": "沪深300",
-        "close": 3995.2034,
-        "change": 0.09714566036449672,
-        "change_amount": "3.88"
+        "close": 3992.5415,
+        "change": -0.06662739624220533,
+        "change_amount": "-2.66"
       },
       {
         "name": "创业板指",
-        "close": 2359.2126,
-        "change": 1.2903372058905576,
-        "change_amount": "30.05"
+        "close": 2366.4714,
+        "change": 0.3076789264350345,
+        "change_amount": "7.26"
       }
     ],
     "亚太": [
       {
         "name": "恒生指数",
-        "close": 21956.81,
-        "change": -0.7662805811710525,
-        "change_amount": "-169.55"
+        "close": 21872.67,
+        "change": -0.38320685017542644,
+        "change_amount": "-84.14"
       },
       {
         "name": "恒生科技指数",
-        "close": 3556.93,
-        "change": -1.1007863156606983,
-        "change_amount": "-39.59"
+        "close": 3553.97,
+        "change": -0.08321783110716366,
+        "change_amount": "-2.96"
       },
       {
         "name": "日经225",
-        "close": 58727.61,
-        "change": 1.1971142571048956,
-        "change_amount": "694.72"
+        "close": 60329.39,
+        "change": 0.9430988389000144,
+        "change_amount": "563.65"
       },
       {
         "name": "韩国KOSPI",
-        "close": 5152.7,
-        "change": 2.2423998301482873,
-        "change_amount": "113.01"
+        "close": 5128.78,
+        "change": -0.4827637057935547,
+        "change_amount": "-24.88"
       }
     ],
     "欧股": [
       {
         "name": "英国富时100",
-        "close": 10496.61,
-        "change": -1.0207584069945288,
-        "change_amount": "-108.25"
+        "close": 10596.25,
+        "change": 0.9492588559544407,
+        "change_amount": "99.64"
       },
       {
         "name": "德国DAX",
-        "close": 24823.37,
-        "change": -1.2664183945680891,
-        "change_amount": "-318.40"
+        "close": 25175.51,
+        "change": 1.4185825695705274,
+        "change_amount": "352.14"
       },
       {
         "name": "法国CAC40",
-        "close": 8012.95,
-        "change": -1.3671802875916186,
-        "change_amount": "-111.07"
+        "close": 8074.45,
+        "change": 0.7675075970772313,
+        "change_amount": "61.50"
       }
     ],
     "美股": [
       {
         "name": "道琼斯",
-        "close": 47916.42,
-        "change": 0.4252673928201807,
-        "change_amount": "202.91"
+        "close": 48973.79,
+        "change": 2.2066965770815155,
+        "change_amount": "1057.37"
       },
       {
         "name": "纳斯达克",
-        "close": 23448.4985,
-        "change": 1.4804175543039195,
-        "change_amount": "342.07"
+        "close": 24420.1752,
+        "change": 4.143875992742136,
+        "change_amount": "971.68"
       },
       {
         "name": "标普500",
-        "close": 6974.08,
-        "change": 1.1695142932576659,
-        "change_amount": "80.62"
+        "close": 7196.6,
+        "change": 3.190671744516846,
+        "change_amount": "222.52"
       }
     ]
   }
