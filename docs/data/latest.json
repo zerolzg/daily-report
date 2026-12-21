@@ -1,11 +1,11 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-20T08:05:17.947569",
+  "generated_at": "2026-12-21T08:05:18.226877",
   "assets": [
     {
       "type": "horizontal_bar",
       "title": "全球主要资产标的表现排名",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "data": [
         {
           "name": "标普500指数",
